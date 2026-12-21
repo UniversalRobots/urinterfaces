@@ -21,5 +21,4 @@ int8 PROFISAFE_EMERGENCY_STOP=20
 int8 SAFETY_API_SAFEGUARD_STOP=22
 int8 IO_PLANE_STOP=23
 
-std_msgs/Header header
 int8 data
