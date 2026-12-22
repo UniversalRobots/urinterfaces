@@ -26,7 +26,7 @@ a breaking change in the next release and this breaking release will come to ROS
 
 | PolyScope X version | Branch to use | Released version          |
 |---------------------|---------------|---------------------------|
-| up to 10.16.x       | `pre-10.17`   | <= 9.0.0                  |
+| up to 10.16.x       | `v10.16`   | <= 9.0.0                  |
 | 10.17.0 and newer   | `master`      | Build from source for now |
 
 ## Build from source
