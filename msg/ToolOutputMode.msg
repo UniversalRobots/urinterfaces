@@ -9,4 +9,4 @@ uint8 OUTPUT_MODE_SINKING=1
 uint8 OUTPUT_MODE_SOURCING=2
 uint8 OUTPUT_MODE_PUSH_PULL=3
 
-uint8[2] output_pin_mode
+uint8[] output_pin_mode
