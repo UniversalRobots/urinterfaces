@@ -1,2 +1,1 @@
-std_msgs/Header header
-float64[6] data
+float64[] data
