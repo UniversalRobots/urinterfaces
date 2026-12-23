@@ -16,4 +16,4 @@ uint8 JOINT_MODE_RUNNING=253
 uint8 JOINT_MODE_IDLE=255
 
 uint8[] joint_modes
-uint8 tool_mode
+uint8 tool_mode 252
