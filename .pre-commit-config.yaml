@@ -20,7 +20,8 @@ repos:
   - repo: https://github.com/justagist/roschema
     rev: v0.6.0
     hooks:
-     - id: roschema-check
+      - id: roschema-check
+        stages: [pre-commit]
 
   # Cmake hooks
   - repo: local
