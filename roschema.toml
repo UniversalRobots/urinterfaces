@@ -1,0 +1,5 @@
+[check]
+level = "behavior"     # wire | introspection | source | behavior
+
+[check.rules]
+RS030 = "error"        # Treat changing default values as error

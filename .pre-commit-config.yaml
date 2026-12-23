@@ -17,6 +17,11 @@ repos:
       - id: trailing-whitespace
       - id: fix-byte-order-marker
 
+  - repo: https://github.com/justagist/roschema
+    rev: v0.6.0
+    hooks:
+      - id: roschema-check
+        stages: [pre-commit]
 
   # Cmake hooks
   - repo: local
