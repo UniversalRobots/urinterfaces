@@ -24,7 +24,7 @@ set(msg_files
   "msg/AnalogIO.msg"
   "msg/AnalogIOStateStamped.msg"
   "msg/AnalogStamped.msg"
-  "msg/BoolStam.msg"
+  "msg/BoolStamped.msg"
   "msg/ControlCycle.msg"
   "msg/ControlCycleStamped.msg"
   "msg/Current.msg"
