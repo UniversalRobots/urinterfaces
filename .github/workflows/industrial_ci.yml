@@ -17,8 +17,11 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        ROS_DISTRO: [humble, jazzy, kilted, lyrical, rolling]
+        ROS_DISTRO: [humble, jazzy, lyrical, rolling]
         ROS_REPO: [main, testing]
+        exclude: # rolling currently has no main
+          - ROS_DISTRO: rolling
+            ROS_REPO: main
     steps:
       - uses: actions/checkout@v6
       - uses: 'ros-industrial/industrial_ci@master'
