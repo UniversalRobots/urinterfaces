@@ -1,19 +1,24 @@
 name: Stability check
-on: pull_request
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited]
 jobs:
   roschema:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
       - uses: actions/checkout@v7
         with:
           fetch-depth: 0
+          persist-credentials: false
       - name: Set up Python
         uses: actions/setup-python@v7
         with:
           python-version: "3.14"
       - name: Install dependencies
         run: |
-          python -m pip install roschema
+          python -m pip install roschema==0.6.0
       - name: Run roschema
         run: |
           roschema check --against ${{github.event.pull_request.base.sha}}
